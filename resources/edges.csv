@@ -1,0 +1,4 @@
+from,to,weight
+A,B,2
+B,C,3
+A,C,9
