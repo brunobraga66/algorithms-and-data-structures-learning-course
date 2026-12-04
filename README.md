@@ -7,13 +7,17 @@
 ![Exercises](https://img.shields.io/badge/Exercises-100-3776AB?style=for-the-badge)
 ![Modules](https://img.shields.io/badge/Modules-13-475569?style=for-the-badge)
 
-[🗺️ Roadmap](#-course-roadmap) · [📂 Exercises](#-exercise-index)
+[📘 Workbook](./Algorithms_and_Data_Structures_Practice_Workbook.pdf) · [🗺️ Roadmap](#-course-roadmap) · [📂 Exercises](#-exercise-index)
 
 </div>
 
 ## 👋 Why I built this
 
 I want to become a better programmer through hands-on practice, connecting Algorithms & Data Structures to practical engineering and industrial automation. All examples use fictional data. 
+
+## 📘 Practice workbook
+
+[**Download the modern 100-exercise PDF workbook**](./Algorithms_and_Data_Structures_Practice_Workbook.pdf) — 103 A4 pages in English, with a clickable module index, one exercise per page, hints and expected results where provided, space for tests and notes, 10 Full Projects, and a resource guide. Download the [repository ZIP](https://github.com/brunobraga66/algorithms-and-data-structures-learning-course/archive/refs/heads/main.zip) to study offline with the supplied sample inputs.
 
 ## 🗺️ Course roadmap
 
