@@ -238,13 +238,9 @@ python3 solutions/01_Complexity_and_Search/ex01.py
 
 - [🐍 Python](https://github.com/brunobraga66/python-learning-course)
 - [💜 C#](https://github.com/brunobraga66/csharp-learning-course)
-- [🦀 Rust](https://github.com/brunobraga66/rust-learning-course)
 - [🗃️ SQL](https://github.com/brunobraga66/sql-learning-course)
-- [🐘 PostgreSQL](https://github.com/brunobraga66/postgresql-learning-course)
 - [🏭 Structured Text](https://github.com/brunobraga66/structured-text-learning-course)
-- [🔌 C](https://github.com/brunobraga66/c-learning-course)
 - 🧠 Algorithms & Data Structures — **You are here**
-- [⚙️ C++](https://github.com/brunobraga66/cpp-learning-course)
 - [🐧 Linux & Bash](https://github.com/brunobraga66/linux-bash-learning-course)
 - [🐳 Docker](https://github.com/brunobraga66/docker-learning-course)
 - [🌿 Git & GitHub](https://github.com/brunobraga66/git-learning-course)
